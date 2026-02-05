@@ -134,6 +134,8 @@ return {
         "typescript",
         "vim",
         "yaml",
+        "c",
+        "cpp",
       },
     },
   },
@@ -148,6 +150,8 @@ return {
       vim.list_extend(opts.ensure_installed, {
         "tsx",
         "typescript",
+        "c",
+        "cpp",
       })
     end,
   },
